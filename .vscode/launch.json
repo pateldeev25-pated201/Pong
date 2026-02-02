@@ -9,6 +9,20 @@
             "name": "Main",
             "request": "launch",
             "mainClass": "first.Main",
+            "projectName": "U4A4_d4fd40fb"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "first.Main",
+            "projectName": "U4A4_c6f3e2fa"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "first.Main",
             "projectName": "U4A4_918c709a"
         },
         {
