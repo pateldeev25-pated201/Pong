@@ -1,0 +1,203 @@
+<mxfile host="65bd71144e">
+    <diagram id="mce_Nv4H_Mn0HMJLUUdI" name="Page-1">
+        <mxGraphModel dx="2508" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="none" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="7" value="" style="group;dropTarget=0;pointerEvents=0;strokeWidth=4;strokeColor=#030303;" parent="1" vertex="1">
+                    <mxGeometry x="-197" y="630" width="225" height="244" as="geometry"/>
+                </mxCell>
+                <UserObject label="+draw: Draw&#10;+height: int&#10;+width: int&#10;+frame: JFrame&#10;" lucidchartObjectId="SCqQZxjqjhww" id="8">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="7" vertex="1">
+                        <mxGeometry y="46" width="225" height="134" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="+main(args: String[])" lucidchartObjectId="0CqQBKTEI3jP" id="9">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="7" vertex="1">
+                        <mxGeometry y="164" width="225" height="80" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="Main" lucidchartObjectId="ZFqQkP3QVq~4" id="10">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;fontStyle=1;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="7" vertex="1">
+                        <mxGeometry width="225" height="46" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="15" value="" style="group;dropTarget=0;pointerEvents=0;strokeColor=#030303;" parent="1" vertex="1">
+                    <mxGeometry x="198" y="1065" width="240" height="383" as="geometry"/>
+                </mxCell>
+                <UserObject label="#image: ImageIcon&#10;#x: int&#10;#y: int&#10;#sprtx: int&#10;#sprty: int&#10;#width: int&#10;#height: int&#10;#velx:int&#10;#vely:int" lucidchartObjectId="oFrQ9Q5A4oor" id="16">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="15" vertex="1">
+                        <mxGeometry y="44" width="240" height="228" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="+Ball(x: int,y:int,velx: int,vely: int, file:String)&lt;br&gt;+drawSprite(g: Graphics)" lucidchartObjectId="oFrQRz1fCZuD" id="17">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="15" vertex="1">
+                        <mxGeometry y="272" width="240" height="111" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="Ball" lucidchartObjectId="oFrQYf5FJoIb" id="18">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;fontStyle=1;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="15" vertex="1">
+                        <mxGeometry width="240" height="46" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="19" value="" style="group;dropTarget=0;pointerEvents=0;strokeColor=#030303;" parent="1" vertex="1">
+                    <mxGeometry x="573" y="1065" width="240" height="362" as="geometry"/>
+                </mxCell>
+                <UserObject label="#image: ImageIcon&#10;#x: int&#10;#y: int&#10;#sprtx: int&#10;#sprty: int&#10;#width: int&#10;#height: int" lucidchartObjectId="lGrQyI3p6Zzt" id="20">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="19" vertex="1">
+                        <mxGeometry y="43" width="240" height="224" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="+Paddle(x: int,y:int)&#10;+drawSprite(g: Graphics)&#10;" lucidchartObjectId="lGrQWyNDYzpY" id="21">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="19" vertex="1">
+                        <mxGeometry y="267" width="240" height="95" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="Paddle" lucidchartObjectId="lGrQAMSvi4Ke" id="22">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;fontStyle=1;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;" parent="19" vertex="1">
+                        <mxGeometry width="240" height="43" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" lucidchartObjectId="8bMQt.TI94e7" id="23">
+                    <mxCell style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=1.005;exitY=0.5;exitPerimeter=0;entryX=-0.004;entryY=0.648;entryPerimeter=0;" parent="1" source="24" target="12" edge="1">
+                        <mxGeometry width="100" height="100" relative="1" as="geometry">
+                            <Array as="points"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" lucidchartObjectId="8cMQ9CGsyvlV" id="25">
+                    <mxCell style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=0.5;exitY=1.005;exitPerimeter=0;entryX=0.5;entryY=-0.025;entryPerimeter=0;" parent="1" source="27" target="18" edge="1">
+                        <mxGeometry width="100" height="100" relative="1" as="geometry">
+                            <Array as="points"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="" lucidchartObjectId="CdMQVM7W_xoj" id="28">
+                    <mxCell style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=0.581;exitY=1.005;exitPerimeter=0;entryX=0.5;entryY=-0.026;entryPerimeter=0;" parent="1" source="29" target="22" edge="1">
+                        <mxGeometry width="100" height="100" relative="1" as="geometry">
+                            <Array as="points"/>
+                        </mxGeometry>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="31" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=1.005;exitY=0.5;exitPerimeter=0;entryX=-0.004;entryY=0.648;entryPerimeter=0;" parent="1" source="8" target="6" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="29.124999999999773" y="735" as="sourcePoint"/>
+                        <mxPoint x="351.74" y="592.5520000000001" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="1" lucidchartObjectId="EcMQM8z.Dilx" id="6">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontColor=#1d262b;spacing=0;fillColor=#ffffff;strokeWidth=1.5;strokeColor=#030303;" parent="1" vertex="1">
+                        <mxGeometry x="28" y="728" width="55" height="30" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="32" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=1.005;exitY=0.5;exitPerimeter=0;entryX=-0.004;entryY=0.648;entryPerimeter=0;" parent="1" source="6" target="24" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="108.27500000000009" y="725" as="sourcePoint"/>
+                        <mxPoint x="351.74" y="592.5520000000001" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="1" lucidchartObjectId="PcMQ8tU3KO1v" id="24">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontColor=#1d262b;spacing=0;fillColor=#ffffff;strokeWidth=1.5;strokeColor=#030303;" parent="1" vertex="1">
+                        <mxGeometry x="343" y="400" width="60" height="29" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="34" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=0.5;exitY=1.005;exitPerimeter=0;entryX=0.5;entryY=-0.025;entryPerimeter=0;" parent="1" source="30" target="27" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="510.5" y="918.1399999999999" as="sourcePoint"/>
+                        <mxPoint x="318" y="1063.8500000000004" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="1" lucidchartObjectId="bdMQeNq9jFaC" id="27">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontColor=#1d262b;spacing=0;fillColor=#ffffff;strokeWidth=1.5;strokeColor=#030303;" parent="1" vertex="1">
+                        <mxGeometry x="298" y="1040" width="40" height="25" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="35" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;exitX=0.159;exitY=1.005;exitPerimeter=0;entryX=0.5;entryY=-0.025;entryPerimeter=0;exitDx=0;exitDy=0;" parent="1" source="11" target="30" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="510.5" y="918.1399999999999" as="sourcePoint"/>
+                        <mxPoint x="318" y="1039.375" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="1" lucidchartObjectId="OdMQX5yGhAF0" id="30">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontColor=#1d262b;spacing=0;fillColor=#ffffff;strokeWidth=1.5;strokeColor=#030303;" parent="1" vertex="1">
+                        <mxGeometry x="438" y="790" width="30" height="30" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="94" value="" style="group" parent="1" connectable="0" vertex="1">
+                    <mxGeometry x="403" y="215" width="315" height="575" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="" style="group;dropTarget=0;pointerEvents=0;strokeColor=#030303;container=0;" parent="94" vertex="1">
+                    <mxGeometry width="315" height="575" as="geometry"/>
+                </mxCell>
+                <UserObject label="Draw" lucidchartObjectId="FGqQGA-ZxqC-" id="14">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;fontStyle=1;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;container=0;" parent="94" vertex="1">
+                        <mxGeometry y="-186.06032906764167" width="315" height="52.55941499085923" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="+ball: Ball&lt;br&gt;+egg: Ball&lt;br&gt;+paddle1: Paddle&lt;br&gt;+paddle2: Paddle&lt;br&gt;+ballRect: Rectangle&lt;br&gt;+paddle1Rect: Rectangle&lt;br&gt;+ paddle2Rect: Rectangle&lt;br&gt;+random: int&lt;br&gt;+random2: int&lt;br&gt;+random3: int&lt;br&gt;+random4: int&lt;br&gt;+collisionTrigger: boolean&lt;br&gt;+collisionTrigger2: boolean&lt;br&gt;+score1: int&lt;br&gt;+score2: int&lt;br&gt;+started: boolean&lt;br&gt;+selected: boolean&lt;br&gt;+singleplayer: boolean" lucidchartObjectId="FGqQAM~OxSTj" id="12">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;container=0;" parent="94" vertex="1">
+                        <mxGeometry y="-132.44972577696527" width="315" height="468.82998171846435" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="+Draw():&lt;br&gt;+paint(g: Graphics) &lt;br&gt;+update()&lt;br&gt;+run()&lt;br&gt;+checkcollision()&lt;br&gt;+ChatGPT(singleplayer: boolean)&lt;br&gt;+keyPressed(e: KeyEvent)&lt;br&gt;+keyReleased(e: KeyEvent)&lt;br&gt;+keyTyped(e: KeyEvent)" lucidchartObjectId="FGqQZKZ9TROo" id="13">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontFamily=Droid Serif;fontColor=#1d262b;spacing=9;strokeOpacity=100;fillOpacity=100;rounded=1;absoluteArcSize=1;arcSize=9;fillColor=#ffffff;strokeWidth=2.3;strokeColor=#030303;container=0;" parent="94" vertex="1">
+                        <mxGeometry y="335.3290676416819" width="315" height="239.6709323583181" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <UserObject label="2" lucidchartObjectId="EdMQcwIXJCPD" id="29">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontColor=#1d262b;spacing=0;fillColor=#ffffff;strokeWidth=1.5;strokeColor=#030303;" parent="1" vertex="1">
+                        <mxGeometry x="668" y="1040" width="50" height="25" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="96" value="" style="group;fillColor=none;" parent="1" connectable="0" vertex="1">
+                    <mxGeometry x="-67" y="941" width="210" height="159" as="geometry"/>
+                </mxCell>
+                <mxCell id="46" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#36393d;fillColor=#ffffff;" parent="96" vertex="1">
+                    <mxGeometry x="140" y="29" width="70" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#0F0806;fillColor=#4F2916;fontColor=#ffffff;" parent="96" vertex="1">
+                    <mxGeometry y="29" width="70" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="49" style="edgeStyle=none;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.3333333333333333;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#030303;startArrow=classic;startFill=1;" parent="96" source="46" target="48" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="65" value="Me + Matti" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="96" vertex="1">
+                    <mxGeometry x="70" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="99" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;entryX=0.5;entryY=-0.026;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="13" target="26" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="639.25" y="797" as="sourcePoint"/>
+                        <mxPoint x="693" y="1039.35" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="37" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;entryX=0.5;entryY=-0.026;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="26" target="29" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="639" y="950"/>
+                            <mxPoint x="693" y="950"/>
+                        </Array>
+                        <mxPoint x="793" y="940" as="sourcePoint"/>
+                        <mxPoint x="693" y="1063.882" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="100" value="" style="html=1;jettySize=18;whiteSpace=wrap;fontSize=13;strokeColor=#030303;strokeWidth=1.5;rounded=1;arcSize=12;edgeStyle=orthogonalEdgeStyle;startArrow=none;endArrow=none;entryX=0.5;entryY=-0.026;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="13" target="26" edge="1">
+                    <mxGeometry width="100" height="100" relative="1" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="639.25" y="762" as="sourcePoint"/>
+                        <mxPoint x="693" y="1039.35" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="1" lucidchartObjectId=".cMQ-f93GWJ_" id="26">
+                    <mxCell style="html=1;overflow=block;blockSpacing=1;whiteSpace=wrap;fontSize=20;fontColor=#1d262b;spacing=0;fillColor=#ffffff;strokeWidth=1.5;strokeColor=#030303;" parent="1" vertex="1">
+                        <mxGeometry x="619" y="870" width="40" height="30" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
